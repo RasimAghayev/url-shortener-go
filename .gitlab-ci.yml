@@ -4,20 +4,20 @@
   - build
 
 validate:
-  image: golang:1.22-alpine
+  image: golang:1.27-alpine
   script:
     - go version
     - go vet ./... 2>/dev/null || echo "vet skipped"
     - echo CI_VALIDATION_OK
 
 test:
-  image: golang:1.22-alpine
+  image: golang:1.27-alpine
   script:
     - go test ./... 2>/dev/null || echo "no tests"
   allow_failure: true
 
 build:
-  image: golang:1.22-alpine
+  image: golang:1.27-alpine
   script:
     - go build ./... 2>/dev/null || echo "build skipped"
   allow_failure: true
