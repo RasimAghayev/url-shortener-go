@@ -1,0 +1,24 @@
+# CODEOWNERS
+* @RasimAghayev
+
+README.md @RasimAghayev
+CHANGELOG.md @RasimAghayev
+CONTRIBUTING.md @RasimAghayev
+SECURITY.md @RasimAghayev
+SUPPORT.md @RasimAghayev
+ACCESSIBILITY.md @RasimAghayev
+LICENSE @RasimAghayev
+CODE_OF_CONDUCT.md @RasimAghayev
+go.mod @RasimAghayev
+go.sum @RasimAghayev
+main.go @RasimAghayev
+
+/.github/ @RasimAghayev
+/.gitlab-ci.yml @RasimAghayev
+/.gitignore @RasimAghayev
+
+/cmd/ @RasimAghayev
+/internal/ @RasimAghayev
+/pkg/ @RasimAghayev
+
+/.github/workflows/ @RasimAghayev
