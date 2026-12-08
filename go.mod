@@ -1,4 +1,4 @@
-﻿module url-shortener-go
+module url-shortener-go
 
 go 1.22
 
